@@ -1,16 +1,71 @@
-# yemenstore
+# 🛍️ YemanStore - تطبيق تسوق إلكتروني يمني
 
-A new Flutter project.
+تطبيق **YemanStore** هو متجر إلكتروني عصري يهدف إلى تقديم تجربة تسوق سلسة وجذابة للمستخدمين، مع دعم كامل للغة العربية. 
 
-## Getting Started
+---
 
-This project is a starting point for a Flutter application.
+## 🌐 جرب التطبيق مباشرة
 
-A few resources to get you started if this is your first Flutter project:
+🔗 **[YemanStore - تجربة التطبيق على الويب](https://chimerical-bonbon-641241.netlify.app/)**
 
-- [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
+---
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+## ✨ الميزات الرئيسية
+
+- ✅ عرض المنتجات في شبكة منسقة
+- ✅ إضافة المنتجات إلى سلة التسوق (مع تحديث فوري للعداد)
+- ✅ إضافة المنتجات إلى قائمة المفضلة ❤️
+- ✅ تصنيف المنتجات حسب الفئات (إلكترونيات، أزياء، عطور، أكسسوارات، رياضة)
+- ✅ البحث عن المنتجات بسهولة
+- ✅ عرض تفاصيل المنتج عند الضغط عليه
+- ✅ دعم الوضع الليلي والنهاري 🌙☀️
+- ✅ صفحة بروفيل مع إمكانية تعديل البيانات
+- ✅ واجهة عربية بالكامل (RTL)
+- ✅ العملة: ريال يمني (ر.ي)
+
+---
+
+## 📸 لقطات من التطبيق
+
+| الصفحة الرئيسية | سلة التسوق | المفضلة |
+|----------------|-----------|---------|
+| ![الصفحة الرئيسية](screenshots/home.png) | ![سلة التسوق](screenshots/cart.png) | ![المفضلة](screenshots/favorites.png) |
+
+| الفئات | البروفيل | تفاصيل المنتج |
+|--------|---------|--------------|
+| ![الفئات](screenshots/categories.png) | ![البروفيل](screenshots/profile.png) | ![تفاصيل المنتج](screenshots/product_details.png) |
+
+---
+
+## 🛠️ التقنيات المستخدمة
+
+- **Flutter** (SDK >=3.0.0)
+- **Provider** - لإدارة الحالة
+- **Google Fonts** - خط Cairo للغة العربية
+- **Flutter Localizations** - دعم اللغة العربية
+
+---
+
+## 📱 المتطلبات الأساسية
+
+- Flutter SDK مثبت
+- Android Studio / VS Code
+- جهاز أو محاكي لتشغيل التطبيق
+
+---
+
+## 🚀 كيفية تشغيل المشروع
+
+```bash
+# 1. استنساخ المشروع
+git clone https://github.com/your-username/yemenstore.git
+
+# 2. الانتقال إلى المجلد
+cd yemenstore
+
+# 3. تحميل الحزم
+flutter pub get
+
+# 4. تشغيل التطبيق
+flutter run -d chrome   # للويب
+flutter run             # يهدف
